@@ -4,7 +4,7 @@ slug: cạo-rêu-vastocean
 category: phu-kien
 short_description: "Dụng cụ hỗ trợ vệ sinh bể cá "
 image: /images/uploads/screenshot-2026-06-27-at-10.48.39.png
-price: 240000
+price: 310000
 unit: Cái
 specs:
   - key: Tên Sản Phẩm
