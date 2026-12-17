@@ -4,7 +4,7 @@ slug: aquaforest-pro-bio-s-50ml
 category: hoa-chat
 short_description: Vi sinh probiotic đậm đặc làm sạch nước, tối ưu môi trường cho bể cá biển.
 image: /images/uploads/screenshot-2026-06-15-at-13.10.06.png
-price: 650000
+price: 700000
 unit: Lọ
 specs:
   - key: Tên Sản Phẩm
