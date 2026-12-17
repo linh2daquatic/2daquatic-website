@@ -5,7 +5,7 @@ category: hoa-chat
 short_description: Nguyên tố vi lượng thiết yếu thúc đẩy sự phát triển và lên
   màu tự nhiên của san hô.
 image: /images/uploads/screenshot-2026-06-17-at-12.33.02.png
-price: 1390000
+price: 1450000
 unit: Lọ
 specs:
   - key: "Tên Sản Phẩm "
