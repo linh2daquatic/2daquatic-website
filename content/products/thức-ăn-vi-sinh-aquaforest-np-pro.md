@@ -4,7 +4,7 @@ slug: aquaforest-np-pro-10ml
 category: hoa-chat
 short_description: "Thức ăn cho vi sinh dạng lỏng giúp kiểm soát NO3, PO4 "
 image: /images/uploads/screenshot-2026-06-15-at-13.10.53.png
-price: 280000
+price: 300000
 unit: Lọ
 specs:
   - key: "Tên Sản Phẩm "
